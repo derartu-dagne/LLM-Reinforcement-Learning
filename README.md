@@ -50,33 +50,13 @@ LLM-Reinforcement-Learning/
 │   ├── 04. DPO-from-Scratch.ipynb
 │   └── 05. Qwen-DPO-Implementation.ipynb
 │
-├── 06. Group-Relative-Policy-Optimization-GRPO/
-│   ├── README.md
-│   ├── 01. Introduction-to-GRPO.ipynb
-│   ├── 02. Understanding-Group-Relative-Advantages.ipynb
-│   ├── 03. GRPO-Objective-and-Loss.ipynb
-│   ├── 04. GRPO-from-Scratch.ipynb
-│   └── 05. Qwen-GRPO-Implementation.ipynb
-│
-├── 07. Advanced-Reinforcement-Learning-for-LLMs/
-│   ├── README.md
-│   ├── 01. Reward-Modeling.ipynb
-│   ├── 02. Rejection-Sampling.ipynb
-│   ├── 03. Online-and-Offline-RL.ipynb
-│   ├── 04. RL-for-LLM-Reasoning.ipynb
-│   └── 05. RL-for-Agentic-Systems.ipynb
-│
-├── 08. Evaluation-and-Experiments/
-│   ├── README.md
-│   ├── 01. Evaluating-LLM-Alignment.ipynb
-│   ├── 02. Reward-Model-Evaluation.ipynb
-│   ├── 03. PPO-vs-DPO-vs-GRPO.ipynb
-│   └── 04. Experimental-Analysis.ipynb
-│
-└── datasets/
-    ├── instruction-datasets/
-    ├── preference-datasets/
-    └── reward-datasets/
+└── 06. Group-Relative-Policy-Optimization-GRPO/
+    ├── README.md
+    ├── 01. Introduction-to-GRPO.ipynb
+    ├── 02. Understanding-Group-Relative-Advantages.ipynb
+    ├── 03. GRPO-Objective-and-Loss.ipynb
+    ├── 04. GRPO-from-Scratch.ipynb
+    └── 05. Qwen-GRPO-Implementation.ipynb
 ```
 
 ## Topics Covered
