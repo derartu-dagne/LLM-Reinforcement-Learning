@@ -37,25 +37,15 @@ LLM-Reinforcement-Learning/
 ├── 04. Proximal-Policy-Optimization-PPO/
 │   ├── README.md
 │   ├── 01. Introduction-to-PPO.ipynb
-│   ├── 02. PPO-from-Scratch.ipynb
-│   ├── 03. PPO-Objective-and-Loss.ipynb
-│   ├── 04. PPO-for-LLMs.ipynb
-│   └── 05. Qwen-PPO-Implementation.ipynb
+│   └── 02. Qwen-PPO-Implementation.ipynb
 │
 ├── 05. Direct-Preference-Optimization-DPO/
 │   ├── README.md
 │   ├── 01. Introduction-to-DPO.ipynb
-│   ├── 02. Understanding-Preference-Datasets.ipynb
-│   ├── 03. DPO-Objective-and-Loss.ipynb
-│   ├── 04. DPO-from-Scratch.ipynb
 │   └── 05. Qwen-DPO-Implementation.ipynb
-│
 └── 06. Group-Relative-Policy-Optimization-GRPO/
     ├── README.md
     ├── 01. Introduction-to-GRPO.ipynb
-    ├── 02. Understanding-Group-Relative-Advantages.ipynb
-    ├── 03. GRPO-Objective-and-Loss.ipynb
-    ├── 04. GRPO-from-Scratch.ipynb
     └── 05. Qwen-GRPO-Implementation.ipynb
 ```
 
